@@ -1,6 +1,6 @@
 # 单位正方形的 11 盘与 12 盘等圆覆盖
 
-[中文 PDF · 6 页](square-cover-11-12.pdf) · [English PDF · 7 pages](square-cover-11-12-en.pdf) · [构型与接触点（下载后在浏览器打开）](figures.html)
+[中文 PDF · 7 页](square-cover-11-12.pdf) · [English PDF · 7 pages](square-cover-11-12-en.pdf) · [构型与接触点（下载后在浏览器打开）](figures.html)
 
 **计算机辅助证明稿，供独立复核。** 本文研究最小公共半径、最优构型在正方形对称下的唯一性及定量刚性。稿件未经同行评议，尚未完成端到端形式化验证。
 

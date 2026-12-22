@@ -1,6 +1,6 @@
 # 单位正方形的 11 盘与 12 盘等圆覆盖
 
-[阅读证明稿（PDF，9 页）](square-cover-11-12.pdf) · [构型与接触点（下载后在浏览器打开）](figures.html)
+[中文 PDF · 6 页](square-cover-11-12.pdf) · [English PDF · 7 pages](square-cover-11-12-en.pdf) · [构型与接触点（下载后在浏览器打开）](figures.html)
 
 **计算机辅助证明稿，供独立复核。** 本文研究最小公共半径、最优构型在正方形对称下的唯一性及定量刚性。稿件未经同行评议，尚未完成端到端形式化验证。
 
@@ -8,6 +8,10 @@
 |---:|---:|---:|---:|---:|
 | 11 | 0.212516016493184 | 5,822 | 5,821 | 1 |
 | 12 | 0.202275889208180 | 79,962 | 79,960 | 2，互为镜像 |
+
+## Verification
+
+Run **python verify.py** from the repository root with Python 3.12 and assertions enabled. Only the standard library is required. The programs replay the finite certificates. The geometric reduction and limiting argument still require independent mathematical review. This is a computer-assisted draft, not a peer-reviewed or fully formalized result.
 
 ## 复核方法
 

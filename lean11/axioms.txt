@@ -1,0 +1,14 @@
+Lean 4.19.0
+Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Checked Final11 884
+
+'Square11.Geometry.Scan.complete_forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square11.Geometry.Scan.missing_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square11.Geometry.Scan.boundary_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square11.Geometry.Scan.bracket_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square11.Root.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square11.Geometry.Scan.missing_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square11.Root.positive_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square11.Root.optimal11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square11.Root.interval11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Square11.Root.solution11' depends on axioms: [propext, Classical.choice, Quot.sound]

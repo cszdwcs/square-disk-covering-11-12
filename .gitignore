@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+lean11/**/*.olean
+lean11/**/*.ilean
